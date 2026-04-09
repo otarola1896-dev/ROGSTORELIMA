@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Gaming | Especialistas en ASUS & NVIDIA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --secondary: #ff0055; /* Un rojo ROG más agresivo */
+            --dark: #050505;
+            --card-bg: #0f0f12;
+            --text: #ffffff;
+            --gray: #888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; background-color: var(--dark); color: var(--text); scroll-behavior: smooth; }
+        h1, h2, h3, .logo { font-family: 'Orbitron', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+
+        /* --- NAVEGACIÓN --- */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px 8%; background: rgba(0, 0, 0, 0.95);
+            position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid var(--secondary);
+        }
+        .logo span { color: var(--secondary); }
+        .nav-links { list-style: none; display: flex; }
+        .nav-links li { margin-left: 25px; }
+        .nav-links a { text-decoration: none; color: var(--text); font-weight: bold; transition: 0.3s; font-size: 0.8rem; }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* --- HERO --- */
+        .hero {
+            height: 75vh;
+            background: linear-gradient(rgba(0,0,0,0.5), var(--dark)), 
+                        url('https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=2070&auto=format&fit=crop') no-repeat center/cover;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero h1 { font-size: 4rem; margin-bottom: 15px; color: #fff; text-shadow: 0 0 20px rgba(255,0,85,0.5); }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; color: var(--primary); font-weight: bold; }
+
+        /* --- GRID & CARDS --- */
+        section { padding: 80px 8%; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 2rem; }
+        .section-title span { color: var(--secondary); }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .card { 
+            background: var(--card-bg); border-radius: 12px; overflow: hidden; 
+            border: 1px solid #1a1a1a; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card:hover { transform: scale(1.03); border-color: var(--primary); box-shadow: 0 0 25px rgba(0, 242, 255, 0.15); }
+
+        .card-img-container { width: 100%; height: 260px; overflow: hidden; background: #000; position: relative; }
+        .card-img-container img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .card:hover img { transform: scale(1.1); filter: contrast(1.1); }
+
+        .card-body { padding: 25px; }
+        .tag { position: absolute; top: 15px; right: 15px; background: var(--secondary); color: white; font-size: 0.7rem; padding: 5px 12px; border-radius: 4px; font-weight: bold; }
+        .price { display: block; font-size: 1.8rem; color: var(--primary); margin: 15px 0; font-weight: 700; }
+
+        .btn { 
+            display: inline-block; padding: 12px 30px; background: transparent; 
+            color: white; text-decoration: none; border: 2px solid var(--secondary);
+            border-radius: 4px; font-weight: bold; transition: 0.3s; width: 100%; text-align: center;
+        }
+        .btn:hover { background: var(--secondary); box-shadow: 0 0 20px var(--secondary); }
+
+        /* --- UBICACION --- */
+        #ubicacion { background: #08080a; }
+        .map-wrapper { 
+            max-width: 1000px; margin: 40px auto 0; border: 1px solid #222; border-radius: 15px; overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5); filter: grayscale(1) invert(0.92);
+        }
+
+        footer { padding: 60px 8%; background: #020202; text-align: center; border-top: 1px solid #111; }
+        .brands { margin-bottom: 20px; font-size: 1.5rem; color: var(--gray); display: flex; justify-content: center; gap: 30px; filter: grayscale(1); opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ROG<span>STORE</span> LIMA</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">HOME</a></li>
+            <li><a href="#productos">HARDWARE</a></li>
+            <li><a href="#ofertas">PROMOS</a></li>
+            <li><a href="#ubicacion">LOCAL</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1>JOIN THE REPUBLIC</h1>
+        <p>Expertos en Componentes de Gama Alta en Wilson</p>
+        <a href="#ofertas" class="btn" style="width: auto;">VER PROMOCIONES</a>
+    </header>
+
+    <section id="ofertas">
+        <h2 class="section-title"><span>//</span> Ofertas Flash</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-container">
+                    <span class="tag">TOP VENTAS</span>
+                    <img src="https://images.unsplash.com/photo-1591489378430-ef2f4c626b35?q=80&w=1000&auto=format&fit=crop" alt="GPU ASUS ROG">
+                </div>
+                <div class="card-body">
+                    <h3>ASUS ROG Strix RTX 4090</h3>
+                    <p>La bestia definitiva de NVIDIA para 4K Ultra.</p>
+                    <span class="price">S/ 7,950.00</span>
+                    <a href="https://wa.me/tu_numero" class="btn">PEDIR POR WHATSAPP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <span class="tag">RECOMENDADO</span>
+                    <img src="https://images.unsplash.com/photo-1555617766-c94804975da3?q=80&w=1000&auto=format&fit=crop" alt="Motherboard Gaming">
+                </div>
+                <div class="card-body">
+                    <h3>Z790 Maximus Hero</h3>
+                    <p>Placa base premium ASUS con soporte DDR5 y PCIe 5.0.</p>
+                    <span class="price">S/ 2,450.00</span>
+                    <a href="https://wa.me/tu_numero" class="btn">STOCK LIMITADO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" style="background: #020202;">
+        <h2 class="section-title"><span>//</span> Componentes Destacados</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?q=80&w=1000&auto=format&fit=crop" alt="Intel CPU">
+                </div>
+                <div class="card-body">
+                    <h3>Intel Core i9-14900K</h3>
+                    <p>24 núcleos para dominar cualquier juego o tarea.</p>
+                    <span class="price">S/ 2,680.00</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=1000&auto=format&fit=crop" alt="Monitor Gamer">
+                </div>
+                <div class="card-body">
+                    <h3>ROG Swift 360Hz</h3>
+                    <p>Monitor competitivo para eSports profesionales.</p>
+                    <span class="price">S/ 2,100.00</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?q=80&w=1000&auto=format&fit=crop" alt="RAM DDR5">
+                </div>
+                <div class="card-body">
+                    <h3>G.Skill Trident Z5 64GB</h3>
+                    <p>Optimizado para Intel XMP 3.0 con RGB.</p>
+                    <span class="price">S/ 1,350.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion">
+        <h2 class="section-title"><span>//</span> Showroom en Wilson</h2>
+        <p style="text-align: center; color: var(--gray);">Visítanos en Av. Garcilaso de la Vega 1250, Lima (Wilson Plaza)</p>
+        <div class="map-wrapper">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.868777178652!2d-77.038481!3d-12.053158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8c6f6004561%3A0xc619028935c13e52!2sWilson%20Plaza!5e0!3m2!1ses!2spe!4v1714000000000!5m2!1ses!2spe" 
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="brands">
+            ASUS | NVIDIA | INTEL | CORSAIR
+        </div>
+        <p><strong>NEXGEN GAMING PERÚ</strong></p>
+        <p style="color: var(--gray); font-size: 0.8rem; margin-top: 10px;">
+            Atención técnica y ventas: Lun-Sáb 10:00 AM - 8:00 PM<br>
+            © 2026 Centro de Lima, Wilson.
+        </p>
+    </footer>
+
+</body>
+</html>
